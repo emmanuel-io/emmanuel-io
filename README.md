@@ -37,7 +37,7 @@ A small, readable identity provider built with FastAPI, SQLite and HTMX.
 
 Browser sessions, OAuth2 and OpenID Connect — deliberately kept simple enough to understand, run and modify.
 
-→ [Documentation](https://emmanuel-io.com/zero-auth-lite/)
+→ [Documentation](https://zero-auth-lite.emmanuel-io.com/)
 
 ## 🔗 Elsewhere
 
